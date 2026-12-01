@@ -4,7 +4,7 @@ jobs:
  lint:
    runs-on: ubuntu-latestdefaults:
    run:
-     working-directory: ./basic_lab02_02-master
+      working-directory: ./basic_lab02_02-master
 
    
    steps:
