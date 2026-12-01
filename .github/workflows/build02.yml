@@ -2,7 +2,11 @@ name: Build V2
 on: push
 jobs:
  lint:
-   runs-on: ubuntu-latest
+   runs-on: ubuntu-latestdefaults:
+   run:
+     working-directory: ./basic_lab02_02-master
+
+   
    steps:
      - name: Get code
        uses: actions/checkout@v4
